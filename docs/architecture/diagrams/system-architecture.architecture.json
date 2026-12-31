@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "ReachInbox durable email scheduling architecture",
+    "title": "SupMail durable email scheduling architecture",
     "quality_profile": "showcase",
     "viewBox": [1380, 560],
     "views": [

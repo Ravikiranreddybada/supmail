@@ -1,6 +1,6 @@
 # ADR 0008 — SupMail name and product scope
 
-Status: accepted, 24 Dec 2026.
+Status: accepted, 24 Dec 2026. Update 31 Dec 2026: the GitHub repo is now `supmail`; old links redirect.
 
 ## Context
 
@@ -22,7 +22,7 @@ The app began as "ReachInbox Scheduler", a scheduling project. It then grew into
 | Package names `@reachinbox/*` → `@supmail/*`                    | Login token issuer and audience: changing them would sign every user out                                                                                                                                |
 | Log service names, Prometheus prefix `reachinbox_` → `supmail_` | The `system@reachinbox.invalid` row from an applied migration                                                                                                                                           |
 | Message-ID domain and `X-SupMail-*` headers on new emails       | The old `@reachinbox.local` IDs and `X-ReachInbox-*` headers are still recognised, so replies to old emails still find their thread. New Message-IDs now use the sender's own domain (`<sm-id@domain>`) |
-| Demo sender name                                                | The repository folder and GitHub repo name                                                                                                                                                              |
+| Demo sender name                                                | The repository folder and demo address                                                                                                                                                                  |
 
 ## Consequences
 
