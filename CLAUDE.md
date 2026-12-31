@@ -2,7 +2,7 @@
 
 ## What this is
 
-- **SupMail** (capital S, capital M) is the user's own cold-email outreach app. It is a personal product. The GitHub repo is `supmail`. Folders, internal names and the demo address keep the old ReachInbox name (ADR 0008).
+- **SupMail** (capital S, capital M) is the user's own cold-email outreach app. It is a personal product. The GitHub repo is `supmail`. The demo is at `supmail.129-203-68-36.sslip.io`; the old `reachinbox` address forwards to it. Folders and internal names keep the old ReachInbox name (ADR 0008).
 - Feature status: `docs/product/features.md`. What is left: `docs/product/roadmap.md`. Brand and logo: `docs/product/brand.md`.
 - SupMail work happens on branch `feat/supmail`, never directly on `main`.
 - Only two branches: `feat/supmail` (work) and `main` (deploy). When work is tested, fast-forward `main` to `feat/supmail` and push. Oracle deploys build from `main`. One worktree only: `/home/ravi/ReachInbox`.

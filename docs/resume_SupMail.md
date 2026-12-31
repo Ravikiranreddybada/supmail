@@ -4,7 +4,7 @@
 **Repository:** <https://github.com/Ravikiranreddybada/supmail> (public)
 **Project type:** my own project; sole commit author; Nov 2026 – present
 **Reviewed source:** `main` at `2e33b66` (2026-12-25). Branches checked: `main`, `feat/supmail`, `audit-docs`. Not merged: 11 code and test commits (plus this file) on `feat/supmail` and 1 on `audit-docs`
-**Resume links:** [GitHub](https://github.com/Ravikiranreddybada/supmail) · [Live demo](https://reachinbox.129-203-68-36.sslip.io/)
+**Resume links:** [GitHub](https://github.com/Ravikiranreddybada/supmail) · [Live demo](https://supmail.129-203-68-36.sslip.io/)
 **Other links:** [CI run for the reviewed commit](https://github.com/Ravikiranreddybada/supmail/actions/runs/51785274183)
 **Project status:** built; tested in CI on `2e33b66`; a demo is deployed from an older build
 
