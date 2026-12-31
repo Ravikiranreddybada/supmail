@@ -17,7 +17,7 @@ The main ones. The folder has the full list.
 
 ## Rules
 
-- Create: `pnpm --filter @reachinbox/api prisma:migrate:dev`.
+- Create: `pnpm --filter @supmail/api prisma:migrate:dev`.
 - Apply: `pnpm db:migrate` (`migrate deploy`; same command in prod and tests).
 - Never edit a migration that is committed. Add a new one.
 - Commit `migration.sql` with the schema change.
